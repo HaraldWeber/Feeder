@@ -119,6 +119,7 @@ open class OPMLImporter(
             UserSettings.SETTING_OPENAI_AZURE_VERSION,
             UserSettings.SETTING_OPENAI_AZURE_DEPLOYMENT_ID,
             UserSettings.SETTING_OPENAI_REQUEST_TIMEOUT_SECONDS,
+            UserSettings.SETTING_OPENAI_SUMMARY_PROMPT,
             -> {
                 val current = settingsStore.openAiSettings.value
                 val newSettings =
@@ -129,6 +130,7 @@ open class OPMLImporter(
                         UserSettings.SETTING_OPENAI_AZURE_VERSION -> current.copy(azureApiVersion = value)
                         UserSettings.SETTING_OPENAI_AZURE_DEPLOYMENT_ID -> current.copy(azureDeploymentId = value)
                         UserSettings.SETTING_OPENAI_REQUEST_TIMEOUT_SECONDS -> current.copy(timeoutSeconds = value.toIntOrNull() ?: 30)
+                        UserSettings.SETTING_OPENAI_SUMMARY_PROMPT -> current.copy(summaryPrompt = value)
                         else -> current
                     }
                 settingsStore.setOpenAiSettings(newSettings)

@@ -825,6 +825,7 @@ class OPMLTest : DIAware {
                         UserSettings.SETTING_OPENAI_AZURE_VERSION -> "2023-05-15"
                         UserSettings.SETTING_OPENAI_AZURE_DEPLOYMENT_ID -> "test-deployment"
                         UserSettings.SETTING_OPENAI_REQUEST_TIMEOUT_SECONDS -> "45"
+                        UserSettings.SETTING_OPENAI_SUMMARY_PROMPT -> "Summarize in one sentence."
                         UserSettings.SETTING_BLOCKLIST_APPLY_TO_SUMMARIES -> "true"
                         UserSettings.SETTING_BLOCKLIST_APPLY_TO_LINKS -> "true"
                         UserSettings.SETTING_PREFERRED_TRANSLATION_LANGUAGE -> "sv"
@@ -915,6 +916,7 @@ private val sampleFile: List<String> =
           <feeder:setting key="pref_openai_azure_version" value="2023-05-15"/>
           <feeder:setting key="pref_openai_azure_deployment_id" value="test-deployment"/>
           <feeder:setting key="pref_openai_request_timeout_seconds" value="45"/>
+          <feeder:setting key="pref_openai_summary_prompt" value="Summarize in one sentence."/>
           <feeder:setting key="pref_blocklist_apply_to_summaries" value="true"/>
           <feeder:setting key="pref_blocklist_apply_to_links" value="true"/>
           <feeder:setting key="pref_openai_translation_language" value="sv"/>
